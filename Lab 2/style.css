@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #222;
+  line-height: 1.6;
+}
+.top-section {
+  text-align: center;
+  background: linear-gradient(120deg, #081b33, #123456);
+  color: #f9f9f9;
+  padding: 50px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.main-title {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+.subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+.menu {
+  margin-top: 15px;
+}
+.menu a {
+  text-decoration: none;
+  color: #e6edf5;
+  margin: 0 12px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.menu a:hover {
+  color: #74c0fc;
+}
+.intro {
+  padding: 60px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+.intro h2 {
+  color: #0b1e35;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+.intro p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #333;
+}
+.projects {
+  background-color: #eef2f5;
+  padding: 60px 20px;
+  text-align: center;
+}
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+.project-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  width: 280px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+}
+.project-card h3 {
+  color: #142b47;
+  margin-bottom: 10px;
+}
+.project-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+.contact {
+  background-color: #fefefe;
+  text-align: center;
+  padding: 60px 20px;
+}
+.contact-form {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  resize: none;
+}
+.contact-form button {
+  background-color: #142b47;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.contact-form button:hover {
+  background-color: #1e3c66;
+}
+.bottom-bar {
+  text-align: center;
+  background-color: #081b33;
+  color: #f1f1f1;
+  padding: 15px;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saeed Negm - Simple Calculator</title>
+  <link rel="stylesheet" href="calculator_style.css">
+</head>
+<body>
+
+  <main class="calc-container">
+    <h1 class="calc-title">Smart Calculator</h1>
+
+    <div class="screen">
+      <input type="text" id="result" readonly>
+    </div>
+
+    <div class="btn-grid">
+      <button onclick="press('7')">7</button>
+      <button onclick="press('8')">8</button>
+      <button onclick="press('9')">9</button>
+      <button onclick="operate('/')">÷</button>
+
+      <button onclick="press('4')">4</button>
+      <button onclick="press('5')">5</button>
+      <button onclick="press('6')">6</button>
+      <button onclick="operate('*')">×</button>
+
+      <button onclick="press('1')">1</button>
+      <button onclick="press('2')">2</button>
+      <button onclick="press('3')">3</button>
+      <button onclick="operate('-')">−</button>
+
+      <button onclick="press('0')">0</button>
+      <button onclick="operate('%')">%</button>
+      <button onclick="operate('+')">+</button>
+      <button onclick="compute()">=</button>
+    </div>
+
+    <div class="bottom">
+      <button class="clear-btn" onclick="resetCalc()">Clear</button>
+    </div>
+  </main>
+
+  <script src="calculator_logic.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  background-color: #a66c6c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.wrapper {
+  width: 75%;
+  max-width: 820px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}

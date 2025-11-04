@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Saeed Negm - Task Tracker</title>
+    <link rel="stylesheet" href="todo_style.css" />
+  </head>
+  <body>
+    <main class="wrapper">
+      <h1 class="title">Task Tracker</h1>
+
+      <section class="task-input">
+        <input
+          type="text"
+          id="taskBox"
+          placeholder="Add a new task..."
+        />
+        <button id="addBtn">Add Task</button>
+      </section>
+
+      <section class="filters">
+        <button class="filter active" data-type="all">All</button>
+        <button class="filter" data-type="active">Pending</button>
+        <button class="filter" data-type="completed">Done</button>
+      </section>
+
+      <ul id="taskList"></ul>
+    </main>
+
+    <script src="todo_logic.js"></script>
+  </body>
+</html>
